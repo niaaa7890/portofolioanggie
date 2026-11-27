@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Kurnia Anggie Oktriana, lulusan baru Ilmu Komputer yang berminat pada UI/UX Design, Frontend Development, IT Support, dan Pengelolaan Situs Web."
+    />
+    <meta name="theme-color" content="#f9a11b" />
+    <title>Kurnia Anggie Oktriana | Portofolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <div class="nav-container">
+        <a class="logo" href="#beranda" aria-label="Kembali ke beranda"
+          >ANGGIE</a
+        >
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+          <a href="#beranda" class="active">Beranda</a>
+          <a href="#tentang">Tentang Saya</a>
+          <a href="#pengalaman">Pengalaman</a>
+          <a href="#proyek">Proyek</a>
+          <a href="#organisasi">Organisasi</a>
+          <a href="#keahlian">Keahlian</a>
+          <a href="#sertifikat">Sertifikat</a>
+          <a href="#kontak" class="nav-cta">Hubungi Saya</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- BERANDA -->
+      <section class="hero" id="beranda">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="blob b1"></span>
+          <span class="blob b2"></span>
+        </div>
+
+        <div class="hero-copy">
+          <span class="badge">Lulusan Ilmu Komputer</span>
+          <h1 class="hero-title">
+            <span class="line"><span>Halo, saya</span></span>
+            <span class="line accent"><span>Kurnia Anggie</span></span>
+            <span class="line accent"><span>Oktriana</span></span>
+          </h1>
+          <p class="hero-role">
+            Tertarik pada
+            <span class="typed" id="typing-text">UI/UX Design</span
+            ><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-desc">
+            Saya lulusan Ilmu Komputer yang menggabungkan ketertarikan pada
+            teknologi, desain digital, dan pemasaran untuk menciptakan
+            pengalaman serta solusi digital yang bermanfaat.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proyek"
+              >Lihat Proyek <i class="fa-solid fa-arrow-right"></i
+            ></a>
+            <a
+              class="btn btn-outline"
+              href="CV Kurnia Anggie Oktriana.pdf"
+              target="_blank"
+              rel="noopener"
+              >Lihat CV</a
+            >
+          </div>
+          <div class="socials" aria-label="Media sosial">
+            <a
+              href="https://www.linkedin.com/in/kurnia-anggie/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="mailto:kurniaanggie10@gmail.com" aria-label="Email"
+              ><i class="fa-regular fa-envelope"></i
+            ></a>
+            <a
+              href="https://wa.me/6287773147863"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/kurniagg_01/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+          <span class="ring" aria-hidden="true"></span>
+          <div class="hero-frame">
+            <img src="main.jpg" alt="Foto Kurnia Anggie Oktriana" />
+          </div>
+          <div class="float-card">
+            <strong>Fresh Graduate</strong>
+            <small>Computer Science</small>
+          </div>
+          <span class="float-chip chip-1"
+            ><i class="fa-solid fa-pen-ruler"></i> UI/UX Design</span
+          >
+          <span class="float-chip chip-2"
+            ><i class="fa-solid fa-headset"></i> IT Support</span
+          >
+          <span class="float-chip chip-3"
+            ><i class="fa-solid fa-bullhorn"></i>Digital Marketing</span
+          >
+        </div>
+      </section>
+
+      <!-- TENTANG SAYA -->
+      <section class="section" id="tentang">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Kenali Saya</p>
+            <h2>Tentang <span>Saya</span></h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-text" data-reveal>
+              <p class="lead">
+                Saya merupakan lulusan S1 Ilmu Komputer dengan IPK 3,68
+                (Cumlaude) yang memiliki ketertarikan pada bidang Teknologi
+                Informasi, khususnya UI/UX Design dan pengembangan solusi
+                digital.
+              </p>
+              <p>
+                Memiliki pengalaman melalui program Studi Independen, magang,
+                dan proyek akademik dalam perancangan antarmuka, pengelolaan
+                website, SEO, serta pengembangan produk digital. Saya pribadi
+                yang adaptif, teliti, bertanggung jawab, dan memiliki kemauan
+                belajar tinggi untuk terus mengembangkan kemampuan serta
+                menciptakan solusi teknologi yang bermanfaat.
+              </p>
+
+              <a class="text-link" href="#kontak"
+                >Mari berdiskusi <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="fact-list">
+              <article class="fact" data-reveal>
+                <span class="icon-box"
+                  ><i class="fa-solid fa-graduation-cap"></i
+                ></span>
+                <div>
+                  <h3>Pendidikan</h3>
+                  <h4>Universitas Putra Bangsa</h4>
+                  <p>S1 Ilmu Komputer · 2022–2026</p>
+                  <span class="highlight">IPK 3,68 / 4,00 · Cumlaude</span>
+                </div>
+              </article>
+              <article class="fact" data-reveal>
+                <span class="icon-box"
+                  ><i class="fa-solid fa-bullseye"></i
+                ></span>
+                <div>
+                  <h3>Target Karier</h3>
+                  <div class="tags">
+                    <span>UI/UX Designer</span><span>IT Support</span>
+                    <span>Pengelolaan Situs Web</span
+                    ><span>Digital Marketing</span>
+                  </div>
+                </div>
+              </article>
+              <article class="fact" data-reveal>
+                <span class="icon-box"><i class="fa-solid fa-award"></i></span>
+                <div>
+                  <h3>Pencapaian</h3>
+                  <p>Juara 3 Lomba Menulis Cerpen Nasional</p>
+                  <p>
+                    Sertifikasi BNSP: Digital Marketing Berbasis Kecerdasan
+                    Buatan
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PENGALAMAN -->
+      <section class="section section-alt" id="pengalaman">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Perjalanan Saya</p>
+            <h2>Perjalanan <span>Pengalaman</span></h2>
+            <p class="section-intro">
+              Pembelajaran dan pengalaman yang saya peroleh melalui kegiatan
+              akademik, magang, proyek, dan organisasi.
+            </p>
+          </div>
+          <div class="card-grid" id="experience-grid"></div>
+        </div>
+      </section>
+
+      <!-- PROYEK -->
+      <section class="section" id="proyek">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Karya Kreatif</p>
+            <h2>Karya <span>Proyek</span></h2>
+            <p class="section-intro">
+              Beberapa karya yang telah saya rancang dan kembangkan selama
+              proses belajar.
+            </p>
+          </div>
+          <div class="card-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- ORGANISASI -->
+      <section class="section section-alt" id="organisasi">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Kepemimpinan & Komunitas</p>
+            <h2>Organisasi & <span>Kegiatan</span></h2>
+            <p class="section-intro">
+              Pengalaman saya dalam berbagai organisasi kampus dan kegiatan
+              masyarakat membantu mengembangkan kemampuan kepemimpinan,
+              pengelolaan keuangan, kerja sama tim, serta komunikasi.
+            </p>
+          </div>
+          <div class="card-grid" id="organization-grid"></div>
+        </div>
+      </section>
+
+      <!-- KEAHLIAN -->
+      <section class="section" id="keahlian">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Kompetensi & Keahlian</p>
+            <h2>Keahlian & <span>Tools</span></h2>
+          </div>
+          <div class="skills-grid">
+            <article class="panel" data-reveal>
+              <span class="icon-box"
+                ><i class="fa-solid fa-laptop-code"></i
+              ></span>
+              <h3>Keahlian Teknis</h3>
+              <div class="tags">
+                <span>Desain UI/UX</span><span>WordPress</span
+                ><span>Prototyping</span> <span>Troubleshooting IT</span
+                ><span>Copywriting</span><span>Pengelolaan Situs Web</span>
+                <span>SEO</span><span>Digital Marketing</span
+                ><span>Analisis Data</span>
+                <span>Manajemen Media Sosial</span>
+              </div>
+            </article>
+            <article class="panel" data-reveal>
+              <span class="icon-box"
+                ><i class="fa-solid fa-screwdriver-wrench"></i
+              ></span>
+              <h3>Perangkat & Software</h3>
+              <div class="tags">
+                <span>Figma</span><span>Canva</span><span>WordPress</span
+                ><span>cPanel</span> <span>Semrush</span><span>CapCut</span
+                ><span>draw.io</span><span>HTML</span> <span>CSS</span
+                ><span>PHP</span><span>Python</span><span>JavaScript</span>
+                <span>MySQL</span><span>React.js</span
+                ><span>Microsoft Office</span><span>Google Trends</span>
+              </div>
+            </article>
+            <article class="panel" data-reveal>
+              <span class="icon-box"
+                ><i class="fa-solid fa-people-group"></i
+              ></span>
+              <h3>Keterampilan Lunak</h3>
+              <div class="tags">
+                <span>Komunikasi</span><span>Kerja Sama Tim</span
+                ><span>Kepemimpinan</span> <span>Adaptabilitas</span
+                ><span>Pemecahan Masalah</span><span>Manajemen Waktu</span>
+                <span>Ketelitian</span><span>Berpikir Kritis</span>
+              </div>
+            </article>
+            <article class="panel" data-reveal>
+              <span class="icon-box"><i class="fa-solid fa-language"></i></span>
+              <h3>Bahasa</h3>
+              <div class="lang">
+                <div class="lang-top">
+                  <span>Bahasa Indonesia</span><strong>Penutur Asli</strong>
+                </div>
+                <div class="bar"><span style="--w: 100%"></span></div>
+              </div>
+              <div class="lang">
+                <div class="lang-top">
+                  <span>Bahasa Inggris</span><strong>Menengah</strong>
+                </div>
+                <div class="bar"><span style="--w: 60%"></span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERTIFIKAT -->
+      <section class="section section-alt" id="sertifikat">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Pengembangan Diri</p>
+            <h2>Sertifikat & <span>Pelatihan</span></h2>
+            <p class="section-intro">
+              Berbagai sertifikasi dan pelatihan yang telah saya ikuti untuk
+              meningkatkan pengetahuan, mengembangkan keterampilan, dan
+              memperluas kompetensi di bidang teknologi informasi dan digital.
+            </p>
+          </div>
+          <div class="cert-grid" id="certificates-grid"></div>
+        </div>
+      </section>
+
+      <!-- KONTAK -->
+      <section class="section" id="kontak">
+        <div class="container contact-grid">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Hubungi Saya</p>
+            <h2>Terbuka untuk <span>Peluang Baru</span></h2>
+            <p class="section-intro">
+              Saya terbuka untuk peluang kerja, kolaborasi, maupun diskusi
+              seputar teknologi dan pengembangan digital. Jangan ragu untuk
+              menghubungi saya melalui kontak berikut.
+            </p>
+          </div>
+          <div class="contact-list">
+            <a
+              class="contact-item"
+              href="mailto:kurniaanggie10@gmail.com"
+              data-reveal
+            >
+              <span class="icon-box"
+                ><i class="fa-regular fa-envelope"></i
+              ></span>
+              <div><small>Email</small><strong>Kirim pesan</strong></div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext"></i>
+            </a>
+            <a
+              class="contact-item"
+              href="https://wa.me/6287773147863"
+              target="_blank"
+              rel="noopener"
+              data-reveal
+            >
+              <span class="icon-box"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></span>
+              <div><small>WhatsApp</small><strong>Hubungi saya</strong></div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext"></i>
+            </a>
+            <a
+              class="contact-item"
+              href="https://www.linkedin.com/in/kurnia-anggie/"
+              target="_blank"
+              rel="noopener"
+              data-reveal
+            >
+              <span class="icon-box"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></span>
+              <div><small>LinkedIn</small><strong>Kunjungi profil</strong></div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext"></i>
+            </a>
+            <a
+              class="contact-item"
+              href="CV Kurnia Anggie Oktriana.pdf"
+              target="_blank"
+              rel="noopener"
+              data-reveal
+            >
+              <span class="icon-box"
+                ><i class="fa-regular fa-file-pdf"></i
+              ></span>
+              <div>
+                <small>Curriculum Vitae</small><strong>Unduh CV</strong>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square ext"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <a class="logo" href="#beranda">ANGGIE</a>
+        <p>Dirancang & dikembangkan oleh Kurnia Anggie Oktriana</p>
+        <p>© <span id="year">2026</span> Hak cipta dilindungi.</p>
+      </div>
+    </footer>
+
+    <a href="#beranda" class="to-top" id="to-top" aria-label="Kembali ke atas">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- MODAL DETAIL -->
+    <div class="modal" id="detail-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" type="button" data-close aria-label="Tutup">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-gallery">
+          <div class="gallery-main" id="gallery-main">
+            <img id="gallery-image" src="" alt="" />
+            <button
+              class="gallery-nav prev"
+              id="gallery-prev"
+              type="button"
+              aria-label="Sebelumnya"
+            >
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button
+              class="gallery-nav next"
+              id="gallery-next"
+              type="button"
+              aria-label="Berikutnya"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+        <div class="modal-body">
+          <span class="pill" id="modal-date"></span>
+          <h3 id="modal-title"></h3>
+          <h4 id="modal-sub"></h4>
+          <div id="modal-desc"></div>
+          <h5>Skills</h5>
+          <div class="tags" id="modal-skills"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
